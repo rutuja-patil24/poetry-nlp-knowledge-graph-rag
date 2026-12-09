@@ -93,17 +93,6 @@ Seven experiments tested what drives retrieval quality in the poem-to-article pi
 
 ---
 
-## 👥 Team & my contributions
-
-Team project with **Rutuja Patil**, **Harshavardhan Reddy** and **Aditya Rajpurohit**. All three of us built the core pipeline together: scraping, the baseline scoring model, the golden cluster, LDA, the knowledge graph and the Gemini integration.
-
-**My individual contributions:**
-- 🧪 Ran the retrieval experiments on **chunk size**, **prompt temperature** and the **embedding-model comparison**
-- 📋 Built the summary tables and the final **Gemini retrieval evaluations**
-- 📊 Refined the radar plots, boxplots and final visualizations
-
----
-
 ## ▶️ Running it
 
-Open [`Pushcart_Prediction_using_NLP_Knowledge_Graphs_Gemini_LLM.ipynb`](Pushcart_Prediction_using_NLP_Knowledge_Graphs_Gemini_LLM.ipynb) in Google Colab and run all cells. The Gemini steps need your own API key from [Google AI Studio](https://aistudio.google.com/apikey). Store it in Colab's 🔑 **Secrets** panel instead of pasting it into the code.
+Open [`Pushcart_Prediction_using_NLP_Knowledge_Graphs_Gemini_LLM.ipynb`](Pushcart_Prediction_using_NLP_Knowledge_Graphs_Gemini_LLM.ipynb) in Google Colab and run all cells. The Gemini steps need your own API key from [Google AI Studio](https://aistudio.google.com/apikey). 
